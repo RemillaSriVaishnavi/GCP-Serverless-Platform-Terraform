@@ -43,11 +43,7 @@ Observability Layer:
 - Cloud Monitoring
 - Cloud Trace
 
-Refer to:
-
-```
-docs/architecture-diagram.png
-```
+![Architecture Diagram](docs/architecture-diagram.png)
 
 ## Security Implementation
 
@@ -75,13 +71,12 @@ All Cloud Functions and Cloud Run services emit logs in structured JSON format:
 
 ```
 {
-"severity": "INFO",
-"message": "Operation Successful",
-"service_context": {
-"service": "service-name"
+  "severity": "INFO",
+  "message": "Operation Successful",
+  "service_context": {
+    "service": "service-name"
+  }
 }
-}
-
 ```
 
 These logs are visible in:
@@ -270,8 +265,6 @@ repo-root/
             ├── Service_Account.png
             ├── Terraform_apply-Success.png
             └── Trace-timeline.png
-
-
 ```
 
 ## Runbook
@@ -294,6 +287,3 @@ This project successfully demonstrates:
 - Distributed Tracing
 - CI/CD Automation
 - WAF Protection
-
-Built following GCP production best practices.
-```
