@@ -1,0 +1,24 @@
+swagger: '2.0'
+info:
+  title: serverless-api
+  version: 1.0.0
+
+paths:
+
+  /upload:
+    post:
+      x-google-backend:
+        address: https://asia-south1-serverless-platform-project.cloudfunctions.net/function-upload
+        protocol: h2
+      responses:
+        '200':
+          description: Upload file
+
+  /api/items:
+    get:
+      x-google-backend:
+        address: https://function-upload-912190570156-as.a.run.app/items
+        protocol: h2
+      responses:
+        '200':
+          description: Items

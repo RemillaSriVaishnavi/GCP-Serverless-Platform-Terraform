@@ -1,0 +1,16 @@
+steps:
+
+# Step 1 - Terraform Init
+- name: 'hashicorp/terraform:1.0.0'
+  args: ['init']
+  dir: 'terraform'
+
+# Step 2 - Terraform Plan
+- name: 'hashicorp/terraform:1.0.0'
+  args: ['plan', '-var=gcp_project_id=$PROJECT_ID']
+  dir: 'terraform'
+
+# Step 3 - Terraform Apply
+- name: 'hashicorp/terraform:1.0.0'
+  args: ['apply', '-auto-approve', '-var=gcp_project_id=$PROJECT_ID']
+  dir: 'terraform'

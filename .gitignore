@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Secrets
+*.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Zip files
+*.zip
